@@ -11,4 +11,39 @@
   --spacing-btn-y: 8px;
   --spacing-btn-x: 14px;
   --shadow-btn: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --color-bg-primary:#020618;
+  --color-bg-card: #0F172BF2;
+  --color-bg-input: #1D293DCC;
+  --color-text-primary: #F1F5F9;
+  --color-text-secondary: #90A1B9;
+  --color-bg-button: #FFFFFF01;
+  --color-text-button: #0F172B;
+  --color-badge-bg: #16245666;
+  --color-border-badge: #1C398E80;
+  --color-text-badge: #8EC5FF;
+  --color-border-card: #1D293D;
+  --color-border-input: #314158;
+  --color-text-label: #CAD5E2;
+  --color-accent-primary: #38BDF8;
+  --color-text-success:#00D492;
+  --color-accent-link: #51A2FF;
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-heading: "Segoe UI Black", "Segoe UI", sans-serif;
+  --font-semibold: "Segoe UI Semibold", "Segoe UI", sans-serif;
+  --text-base: 14px;
+  --text-heading: 30px;
+  --text-xs: 12px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 26843500px;
+  --spacing-badge-x: 11.8px;
+  --spacing-badge-y: 3.8px;
+  --spacing-card: 2rem;
+  --spacing-icon-sm: 1rem;
+  --spacing-icon-md: 1.125rem;
+  --opacity-hover: 0.9;
+}
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
 }
