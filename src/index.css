@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "daisyui";
 @theme {
   --color-bg-light: #ffffff;
   --color-primary: #0f172b;
